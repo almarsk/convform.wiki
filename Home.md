@@ -19,6 +19,5 @@ Admin\
    Reader\
    Tester\
 \
-Run a chatbot\
-   Send a link\
+Run a chatbot
    
