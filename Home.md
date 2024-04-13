@@ -1,4 +1,4 @@
-Note: this wiki is currently in the works, there will be missing information. Feel free to reach out
+**Note: this wiki is currently in the works, there will be missing information. Feel free to reach out**
 
 Welcome to the convform wiki!\
 \
