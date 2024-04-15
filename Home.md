@@ -17,5 +17,6 @@ Contents:\
 [Reader](https://github.com/almarsk/convform/wiki/Reader)\
 [Tester](https://github.com/almarsk/convform/wiki/Tester)\
 \
+[Make a chatbot](https://github.com/almarsk/convform/wiki/Make-a-chatbot)
 [Run a chatbot](https://github.com/almarsk/convform/wiki/Run-a-chatbot)
    
