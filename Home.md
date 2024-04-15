@@ -13,9 +13,6 @@ Contents:\
 \
 \
 [Admin](https://github.com/almarsk/convform/wiki/Admin)\
-   Organizing your flows\
-   Control buttons\
-   Editor\
 [Editor](https://github.com/almarsk/convform/wiki/Editor)\
 [Reader](https://github.com/almarsk/convform/wiki/Reader)\
 [Tester](https://github.com/almarsk/convform/wiki/Tester)\
