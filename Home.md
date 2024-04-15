@@ -1,6 +1,6 @@
 **Note: this wiki is currently in the works, there will be missing information. Feel free to reach out**
 
-Welcome to the convform wiki!\
+Welcome to the Convform wiki!\
 \
 Contents:\
 \
