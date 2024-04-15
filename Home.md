@@ -4,7 +4,7 @@ Welcome to the convform wiki!\
 \
 Contents:\
 \
-`Convcore` - dialogue control
+ - dialogue control
    Conversation design - what is convform about\
    State - a class representing a chatbot self-expression unit\
    Intent - a class representing a chatbot understanding unit\
