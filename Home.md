@@ -4,7 +4,7 @@ Welcome to the convform wiki!\
 \
 Contents:\
 \
-   [Convcore](https://github.com/almarsk/convform/wiki/Convcore) - dialogue control engine
+   [Convcore](https://github.com/almarsk/convform/wiki/Convcore) - dialogue control engine\
    [Conversation design](https://github.com/almarsk/convform/wiki/Conversation-design) - what is convform about\
    [State](https://github.com/almarsk/convform/wiki/State) - a class representing a chatbot self-expression unit\
    [Intent](https://github.com/almarsk/convform/wiki/Intent) - a class representing a chatbot understanding unit\
