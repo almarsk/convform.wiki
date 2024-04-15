@@ -11,6 +11,7 @@ Convcore - dialogue control
    Flow - a class representing one chatbot / flow / script / dialogue tree\
    CStatus - a class representing the chatbot belief state
 \
+\
 Admin\
    Organizing your flows\
    Control buttons\
