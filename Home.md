@@ -4,17 +4,16 @@ Welcome to the convform wiki!\
 \
 Contents:\
 \
-Convcore\
-   Conversation design\
-   State\
-   Intent\
-   Flow\
-   CStatus\
+Convcore - dialogue control
+   Conversation design - what is convform about\
+   State - a class representing a chatbot self-expression unit\
+   Intent - a class representing a chatbot understanding unit\
+   Flow - a class representing one chatbot / flow / script / dialogue tree\
+   CStatus - a class representing the chatbot belief state
 \
 Admin\
-   Folders\
-   Chatbots\
-   Controls\
+   Organizing your flows\
+   Control buttons\
    Editor\
    Reader\
    Tester\
