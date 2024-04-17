@@ -1,6 +1,15 @@
 **Note: this wiki is currently in the works, there will be missing information. Feel free to reach out**
 
 Welcome to the Convform wiki!\
+At its core, convform is a program, that accepts
+- a CStatus (conversation status)
+- user utterance
+- a Flow definiton \
+and returns the next CStatus.\
+
+Other than that there is a webapp including
+- a runtime environment where users are shown the resulting utterance (say) of the chatbot and can input the following answer
+- an admin allowing to create, edit, test, maintain and run different flows and distribute links for running
 \
 Contents:\
 \
