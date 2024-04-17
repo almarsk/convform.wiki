@@ -21,8 +21,8 @@ Other than that there is a webapp including
    [Conversation design](https://github.com/almarsk/convform/wiki/Conversation-design) what is convform about
 - [Convcore](https://github.com/almarsk/convform/wiki//Conversation-design#Convcore) dialogue control engine
 - [State](https://github.com/almarsk/convform/wiki/Conversation-design#State) a class representing a chatbot self-expression unit
-- [Intent](https://github.com/almarsk/convform/wiki/Conversation-design#Intent) a class representing a chatbot understanding unit
 - [Flow](https://github.com/almarsk/convform/wiki/Conversation-design#Flow) a class representing one chatbot / flow / script / dialogue tree
+- [Intent](https://github.com/almarsk/convform/wiki/Conversation-design#Intent) a class representing a chatbot understanding unit
 
 [CStatus](https://github.com/almarsk/convform/wiki/CStatus) a class representing the chatbot belief state
 - [intent matching](https://github.com/almarsk/convform/wiki/CStatus#Intent-matching) how matched intents are determined
