@@ -27,8 +27,8 @@ Contents:
 - [rhematization](https://github.com/almarsk/convform/wiki/Rhematization)
 - [intent matching](https://github.com/almarsk/convform/wiki/Intent-matching)
 - [prompt resolution](https://github.com/almarsk/convform/wiki/Prompt-resolution)
-\
-\
+
+
 [Admin](https://github.com/almarsk/convform/wiki/Admin)\
 [Editor](https://github.com/almarsk/convform/wiki/Editor)\
 [Reader](https://github.com/almarsk/convform/wiki/Reader)\
