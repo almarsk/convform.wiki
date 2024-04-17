@@ -33,7 +33,7 @@ A flow consists of
 ### Intent
 An Intent represents user behavior, dialogue act or literal content of user answer.\
 \
-Intent consists of
+An intent consists of
 - __a name__ an identificator
 - __a match against__ a list of clues to determine, whether the intent is matched, if it is found in *possible intents*
     - strings to *string-match* using regex
@@ -43,6 +43,19 @@ Intent consists of
 - __iterate staes__ states whos usage in usage history is incremented if intent is matched. Useful if a *say* in a state becomes obsolete based on some *user behavior*.
 
 ### State
+A state represents one component of a bot utterance and all the relevant information.\
+\
+A state consists of
+- __name__
+- __intents__
+- __say__
+- __response_type__
+- __emphasis__
+- __iteration__
+- __initiativity__
+- __context_intents__
+- __context_states__
+- __iterate_states__
 
 
 ### Conversation Status
