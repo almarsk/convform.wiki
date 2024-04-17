@@ -30,10 +30,10 @@ Other than that there is a webapp including
 
 
 [Admin](https://github.com/almarsk/convform/wiki/Admin)\
-[Editor](https://github.com/almarsk/convform/wiki/Editor)\
-[Reader](https://github.com/almarsk/convform/wiki/Reader)\
-[Tester](https://github.com/almarsk/convform/wiki/Tester)\
+[Editor](https://github.com/almarsk/convform/wiki/Admin#Editor)\
+[Reader](https://github.com/almarsk/convform/wiki/Admin#Reader)\
+[Tester](https://github.com/almarsk/convform/wiki/Admin#Tester)\
 \
-[Make a chatbot](https://github.com/almarsk/convform/wiki/Make-a-chatbot)\
-[Run a chatbot](https://github.com/almarsk/convform/wiki/Run-a-chatbot)
+[Make a chatbot](https://github.com/almarsk/convform/wiki/Admin#Make-a-chatbot)\
+[Run a chatbot](https://github.com/almarsk/convform/wiki/Admin#Run-a-chatbot)
    
