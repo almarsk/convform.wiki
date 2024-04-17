@@ -35,5 +35,5 @@ Other than that there is a webapp including
 [Tester](https://github.com/almarsk/convform/wiki/Admin#Tester) - how to test and tweak CStatus\
 \
 [Make a chatbot](https://github.com/almarsk/convform/wiki/Admin#Make-a-chatbot) - the minimum steps to make a chatbot work\
-[Run a chatbot](https://github.com/almarsk/convform/wiki/Admin#Run-a-chatbot) - talk to the chatbot or have someone else talk to it
+[Run a chatbot](https://github.com/almarsk/convform/wiki/Admin#Run-a-chatbot) - talk to a chatbot or have someone else talk to it
    
