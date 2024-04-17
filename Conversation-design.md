@@ -33,7 +33,7 @@ A flow consists of
 ### Intent
 An Intent represents user behavior, dialogue act or literal content of user answer.\
 \
-Intent consists of:
+Intent consists of
 - __a name__ an identificator
 - __a match against__ a list of clues to determine, whether the intent is matched, if it is found in *possible intents*
     - strings to *string-match* using regex
