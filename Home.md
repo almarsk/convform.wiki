@@ -6,7 +6,7 @@ At its core, convform is a program, that accepts
 - a CStatus (conversation status)
 - user utterance
 - a Flow definiton \
-and returns the next CStatus.\
+and returns the next CStatus.
 
 Other than that there is a webapp including
 - a runtime environment where users 
