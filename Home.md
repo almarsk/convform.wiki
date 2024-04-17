@@ -8,7 +8,9 @@ At its core, convform is a program, that accepts
 and returns the next CStatus.\
 
 Other than that there is a webapp including
-- a runtime environment where users are shown the resulting utterance (say) of the chatbot and can input the following answer
+- a runtime environment where users are 
+    - shown the resulting utterance (say) of the chatbot and 
+    - can input the following answer
 - an admin allowing to create, edit, test, maintain and run different flows and distribute links for running
 
 Contents:\
