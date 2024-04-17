@@ -1,4 +1,4 @@
-[go home](https://github.com/almarsk/convform/wiki/
+[go home](https://github.com/almarsk/convform/wiki/)
 
 The approach to dialogue control taken in Convform is hybrid rule-based. This means one has the option to make a fully __rule-based__ chatbot with __hardcoded answers__ and __string-matching based intent recognition__, fully rely on the openai API to __resolve prompts__ or look for something in the middle.\
 \
