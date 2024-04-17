@@ -17,7 +17,7 @@ Other than that there is a webapp including
     - can input the following answer
 - an admin allowing to create, edit, test, maintain and run different flows and distribute links for running
 
-### Contents:
+### Contents
    [Conversation design](https://github.com/almarsk/convform/wiki/Conversation-design) - what is convform about\
    [Convcore](https://github.com/almarsk/convform/wiki/Convcore) - dialogue control engine\
    [State](https://github.com/almarsk/convform/wiki/State) - a class representing a chatbot self-expression unit\
