@@ -25,6 +25,8 @@ Flow consists of
 - __a coda__ - a list similar to *the track*, except 
     - it is being used once all the track states are overiterated and 
     - when theres no other states to pick, it end the conversation
+- __persona__ - text that is being used at the start of all the *say* prompts
+- __instructions__ - text displayed to the user before a chat starts
 
 ### State
 
