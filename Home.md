@@ -5,7 +5,7 @@ Welcome to the Convform wiki!\
 At its core, convform is a program, that accepts
 - a CStatus (conversation status)
 - user utterance
-- a Flow definiton,\
+- a Flow definiton,
 
 and returns the next CStatus.
 
