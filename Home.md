@@ -19,10 +19,10 @@ Other than that there is a webapp including
 
 ### Contents
    [Conversation design](https://github.com/almarsk/convform/wiki/Conversation-design) - what is convform about\
-   [Convcore](https://github.com/almarsk/convform/wiki/Convcore) - dialogue control engine\
-   [State](https://github.com/almarsk/convform/wiki/State) - a class representing a chatbot self-expression unit\
-   [Intent](https://github.com/almarsk/convform/wiki/Intent) - a class representing a chatbot understanding unit\
-   [Flow](https://github.com/almarsk/convform/wiki/Flow) - a class representing one chatbot / flow / script / dialogue tree\
+   [Convcore](https://github.com/almarsk/convform/wiki//Conversation-design#Convcore) - dialogue control engine\
+   [State](https://github.com/almarsk/convform/wiki/Conversation-design#State) - a class representing a chatbot self-expression unit\
+   [Intent](https://github.com/almarsk/convform/wiki/Conversation-design#Intent) - a class representing a chatbot understanding unit\
+   [Flow](https://github.com/almarsk/convform/wiki/Conversation-design#Flow) - a class representing one chatbot / flow / script / dialogue tree\
    [CStatus](https://github.com/almarsk/convform/wiki/CStatus) - a class representing the chatbot belief state
 - [rhematization](https://github.com/almarsk/convform/wiki/CStatus#Rhematization)
 - [intent matching](https://github.com/almarsk/convform/wiki/CStatus#Intent-matching)
