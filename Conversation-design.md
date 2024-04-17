@@ -46,10 +46,19 @@ An intent consists of
 A state represents one component of a bot utterance and all the relevant information.\
 \
 A state consists of
-- __name__
-- __intents__
-- __say__
-- __response_type__
+- __a name__ an identificator
+- __intents__ a map of intents 
+    - If previous CStatus has a state in its *last states*, its intents will be considered *possible intents*. 
+    - Intent names are keys here
+    - values are states, that are added to adjacent of respective intents and considered in [rhematization](https://github.com/almarsk/convform/wiki/Rhematization) if their parent intent is matched.
+- __say__ a list of possible chatbot *say* components.
+    - prompt
+        - with a couple of previous turns by default
+        - without context if state is emphasized and comes out as last of emphasized states in rhematization
+    - string that is just returned
+- __response_type__ 
+    - Responsive, Inititative, Connective or Flexible
+    - plays a role in [rhematization](https://github.com/almarsk/convform/wiki/Rhematization)
 - __emphasis__
 - __iteration__
 - __initiativity__
