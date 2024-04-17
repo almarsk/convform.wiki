@@ -14,7 +14,17 @@ The convcore directory is where the python facilitating the main functionality o
 Key classes are [__Flow__](https://github.com/almarsk/convform/wiki/Conversation-design#Flow), [__Intent__](https://github.com/almarsk/convform/wiki/Conversation-design#Intent), [__State__](https://github.com/almarsk/convform/wiki/Conversation-design#State) and [__ConversationStatus__](https://github.com/almarsk/convform/wiki/CStatus).
 
 ### Flow
-
+Flow consists of 
+- __a list of states__, 
+- __a list of intents__, 
+- __the track__ - a list of backbone states of the conversation
+    - pointing at the entry point of the conversation and
+    - determining the next state in case 
+        - there is no state selected and
+        - turns since initiative value >= initiativity
+- __a coda__ - a list similar to *the track*, except 
+    - it is being used once all the track states are overiterated and 
+    - when theres no other states to pick, it end the conversation
 
 ### State
 
