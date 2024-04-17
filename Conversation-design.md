@@ -1,11 +1,9 @@
 [go home](https://github.com/almarsk/convform/wiki/Home)
 
-The approach to dialogue control taken in Convform is hybrid rule-based.
-
-This means one has the option to make a fully rule-based chatbot with hardcoded answers and string-matching based intent recognition, fully rely on the openai API or look for something in the middle.\
+The approach to dialogue control taken in Convform is hybrid rule-based. This means one has the option to make a fully __rule-based__ chatbot with __hardcoded answers__ and __string-matching based intent recognition__, fully rely on the openai API to __resolve prompts__ or look for something in the middle.\
 \
-The design is not done in a diagram interface. Instead we define [states](https://github.com/almarsk/convform/wiki/State) and [intents](https://github.com/almarsk/convform/wiki/Intent) and the connections between them.\
+The design is __not__ done in a __diagram__ interface. Instead we define [__states__](https://github.com/almarsk/convform/wiki/State) and [__intents__](https://github.com/almarsk/convform/wiki/Intent) and the connections between them.\
 \
-When Convform assembles the next reply, it takes into account all the [states](https://github.com/almarsk/convform/wiki/State) that have been matched and went through [rhematization](https://github.com/almarsk/convform/wiki/Rhematization).\
+When Convform assembles the next reply, it takes into account __all the [states](https://github.com/almarsk/convform/wiki/State)__ that have been matched and went through [rhematization](https://github.com/almarsk/convform/wiki/Rhematization). This means, it is not a traditional state machine in the sense that from each state only one direction can be taken. Implications of this are discussed [here](https://github.com/almarsk/convform/wiki/Rhematization). \
 \
-The way states can be matched is described in details in the [states section](https://github.com/almarsk/convform/wiki/State).
+The way states can be matched and considered for the next [CStatus](https://github.com/almarsk/convform/wiki/CStatus) is described in details in the [here](https://github.com/almarsk/convform/wiki/State).
