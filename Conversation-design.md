@@ -14,24 +14,35 @@ The convcore directory is where the python facilitating the main functionality o
 Key classes are [__Flow__](https://github.com/almarsk/convform/wiki/Conversation-design#Flow), [__Intent__](https://github.com/almarsk/convform/wiki/Conversation-design#Intent), [__State__](https://github.com/almarsk/convform/wiki/Conversation-design#State) and [__ConversationStatus__](https://github.com/almarsk/convform/wiki/CStatus).
 
 ### Flow
-Flow consists of 
+A flow describes one chatbot or one piece of conversation design.\
+\
+A flow consists of 
 - __a list of states__, 
 - __a list of intents__, 
-- __the track__ - a list of backbone states of the conversation
+- __the track__ a list of backbone states of the conversation
     - pointing at the entry point of the conversation and
     - determining the next state in case 
         - there is no state selected and
         - turns since initiative value >= initiativity
-- __a coda__ - a list similar to *the track*, except 
+- __a coda__ a list similar to *the track*, except 
     - it is being used once all the track states are overiterated and 
     - when theres no other states to pick, it end the conversation
-- __persona__ - text that is being used at the start of all the *say* prompts
-- __instructions__ - text displayed to the user before a chat starts
-
-### State
-
+- __persona__ text that is being used at the start of all the *say* prompts
+- __instructions__ text displayed to the user before a chat starts
 
 ### Intent
+An Intent represents user behavior, dialogue act or literal content of user answer.\
+\
+Intent consists of:
+- __a name__ an identificator
+- __a match against__ a list of clues to determine, whether the intent is matched, if it is found in *possible intents*
+    - strings to *string-match* using regex
+    - prompt that describe the *user behavior*
+- __adjacent__ states that are considered in [rhematization](https://github.com/almarsk/convform/wiki/Rhematization) if intent is matched
+- __context intents__ intents that are always considered *possible intents* until matched or end of conversation if intent is matched. Can be useful if we expect some user behavior based on previous *user behavior*.
+- __iterate staes__ states whos usage in usage history is incremented if intent is matched. Useful if a *say* in a state becomes obsolete based on some *user behavior*.
+
+### State
 
 
 ### Conversation Status
