@@ -58,13 +58,18 @@ A state consists of
     - string that is just returned
 - __response_type__ 
     - Responsive, Inititative, Connective or Flexible
-    - plays a role in [rhematization](https://github.com/almarsk/convform/wiki/Rhematization)
-- __emphasis__
+    - Plays a role in [rhematization](https://github.com/almarsk/convform/wiki/Rhematization).
+- __emphasis__ 
+    - bool value
+    - If any of selected state are emphasised, only emphasised states are taken into account and only one is chosen for final *say*.
 - __iteration__
+    - How many times a state can be used in a conversation.
+    - If its usage in *states usage history* is higher than this value, it is dissmissed even if considered (adjacent or context).
 - __initiativity__
-- __context_intents__
-- __context_states__
-- __iterate_states__
+    - Can change the [CStatus](https://github.com/almarsk/convform/wiki/CStatus) value of initiativity.
+- __context states__ gives a state to consideration without matching
+- __context intents__ same as in intents
+- __iterate states__ same as intents
 
 
 ### Conversation Status
