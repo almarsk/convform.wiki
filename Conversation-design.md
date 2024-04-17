@@ -11,4 +11,4 @@ The way states can be matched and considered for the next [CStatus](https://gith
 ### Convcore
 
 The convcore directory is where the python facilitating the main functionality of convform lives.\
-Key classes are __Flow__, __Intent__, __State__, __ConversationStatus__.
+Key classes are __Flow__, __Intent__, __State__ and __ConversationStatus__.
