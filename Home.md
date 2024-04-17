@@ -24,9 +24,9 @@ Other than that there is a webapp including
    [Intent](https://github.com/almarsk/convform/wiki/Conversation-design#Intent) - a class representing a chatbot understanding unit\
    [Flow](https://github.com/almarsk/convform/wiki/Conversation-design#Flow) - a class representing one chatbot / flow / script / dialogue tree\
    [CStatus](https://github.com/almarsk/convform/wiki/CStatus) - a class representing the chatbot belief state
-- [rhematization](https://github.com/almarsk/convform/wiki/CStatus#Rhematization)
-- [intent matching](https://github.com/almarsk/convform/wiki/CStatus#Intent-matching)
-- [prompt resolution](https://github.com/almarsk/convform/wiki/CStatus#Prompt-resolution)
+- [intent matching](https://github.com/almarsk/convform/wiki/CStatus#Intent-matching) - how matched intents are determined
+- [rhematization](https://github.com/almarsk/convform/wiki/CStatus#Rhematization) - processing adjacent and context states to produce sensible last states
+- [prompt resolution](https://github.com/almarsk/convform/wiki/CStatus#Prompt-resolution) - how prompt *says* are resolved into actual utterance text
 
 
 [Admin](https://github.com/almarsk/convform/wiki/Admin)\
