@@ -20,3 +20,7 @@ Key classes are [__Flow__](https://github.com/almarsk/convform/wiki/Conversation
 
 
 ### Intent
+
+
+### Conversation Status
+Pulls it all together and so has a [page of its own](https://github.com/almarsk/convform/wiki/CStatus)
