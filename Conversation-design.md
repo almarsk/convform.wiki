@@ -1,1 +1,1 @@
-.
+The approach to dialogue control taken in Convform is hybrid rule-based.\
