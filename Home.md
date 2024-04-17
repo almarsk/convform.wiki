@@ -4,8 +4,8 @@ Welcome to the Convform wiki!\
 \
 Contents:\
 \
-   [Convcore](https://github.com/almarsk/convform/wiki/Convcore) - dialogue control engine\
    [Conversation design](https://github.com/almarsk/convform/wiki/Conversation-design) - what is convform about\
+   [Convcore](https://github.com/almarsk/convform/wiki/Convcore) - dialogue control engine\
    [State](https://github.com/almarsk/convform/wiki/State) - a class representing a chatbot self-expression unit\
    [Intent](https://github.com/almarsk/convform/wiki/Intent) - a class representing a chatbot understanding unit\
    [Flow](https://github.com/almarsk/convform/wiki/Flow) - a class representing one chatbot / flow / script / dialogue tree\
