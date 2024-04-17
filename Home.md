@@ -29,11 +29,11 @@ Other than that there is a webapp including
 - [prompt resolution](https://github.com/almarsk/convform/wiki/CStatus#Prompt-resolution) - how prompt *says* are resolved into actual utterance text
 
 
-[Admin](https://github.com/almarsk/convform/wiki/Admin)\
-[Editor](https://github.com/almarsk/convform/wiki/Admin#Editor)\
-[Reader](https://github.com/almarsk/convform/wiki/Admin#Reader)\
-[Tester](https://github.com/almarsk/convform/wiki/Admin#Tester)\
+[Admin](https://github.com/almarsk/convform/wiki/Admin) - an overview of admin user interface\
+[Editor](https://github.com/almarsk/convform/wiki/Admin#Editor) - an overview of the flow editor\
+[Reader](https://github.com/almarsk/convform/wiki/Admin#Reader) - how to read conversations that have happened\
+[Tester](https://github.com/almarsk/convform/wiki/Admin#Tester) - how to test and tweak CStatus\
 \
-[Make a chatbot](https://github.com/almarsk/convform/wiki/Admin#Make-a-chatbot)\
-[Run a chatbot](https://github.com/almarsk/convform/wiki/Admin#Run-a-chatbot)
+[Make a chatbot](https://github.com/almarsk/convform/wiki/Admin#Make-a-chatbot) - the minimum steps to make a chatbot work\
+[Run a chatbot](https://github.com/almarsk/convform/wiki/Admin#Run-a-chatbot) - talk to the chatbot or have someone else talk to it
    
