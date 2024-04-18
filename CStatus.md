@@ -82,8 +82,15 @@ A CStatus consists of
 
 __Note: TODO flexible implementation of [Langchain](https://python.langchain.com/docs/expression_language/primitives/sequence/) to allow for various LLM chains and LLM providers__
 
+__Note: Prompting has some hardcoded Czech in it for now, edit in__
+- __convcore/prompting/intent_reco.py__
+- __convcore/prompting/resolve_prompt.py__
+
 ### Prompt resolution
-- Prompt resolution for *says* is relatively simple. 
+- Prompt resolution for *says* is relatively simple.
+- All the *prompt says* are resolved concurrently by an API call.
+- The prompt consists of *persona*, a couple previous turns and the prompt.
+- *emphasized* state don't use the context in the prompt.
 
 ### Rhematization
 
