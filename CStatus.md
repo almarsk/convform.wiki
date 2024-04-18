@@ -51,7 +51,9 @@ A CStatus consists of
     - determines whether the conversation is in its closing phase
     - if any [state](https://github.com/almarsk/convform/wiki/Conversation-design#State) in *last states* is in *coda* in [flow](https://github.com/almarsk/convform/wiki/Conversation-design#Flow), coda is set to true
     - plays a role in [rhematization](https://github.com/almarsk/convform/wiki/CStatus#Rhematization)
-- __raw say__ a list of *say* components with info about whether they are a prompt or not
+- __raw say__ 
+    - a list of *say* components with info about whether they are a prompt or not
+    - random *say* is chosen from each *last state*
 - __prompted say__ same as *raw say* but [prompts are resolved](https://github.com/almarsk/convform/wiki/CStatus#Prompt-resolution)
 - __say__
     - final next bot answer
@@ -78,8 +80,11 @@ A CStatus consists of
 - Prompt based intent matching is the __most important__ but also the __least reliable__ part of convform. 
 - Each prompt requires quite a bit of __trial and error__ to work.
 
+### Prompt resolution
+- Prompt resolution for *says* is relatively simple. 
+
 ### Rhematization
 
-### Prompt resolution
+
 
 
