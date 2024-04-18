@@ -68,7 +68,3 @@ A state consists of
 - __context states__ gives a state to consideration without matching
 - __context intents__ same as in intents
 - __iterate states__ same as intents
-
-
-### Conversation Status
-Pulls it all together and therefore has a [page of its own](https://github.com/almarsk/convform/wiki/CStatus)
