@@ -107,7 +107,7 @@ Rhematization is the process of ordering the [states](https://github.com/almarsk
     - check each states iteration value and it's usage value is *states usage*
     - rule out states which have a __smaller or equal__ __iteration__ than __usage__ 
     - states of *type Connective* are only ruled out if they are followed by a *type Flexible* or a *type Initiative* state that is getting ruled out
-- All the *type Initiative* and their previous *type Connective* if there is one are taken out and only the last is appended at the end.
+- All the *type Initiative* states and their previous *type Connective* state (if there is one) are taken out and only the last is appended at the end.
     - The idea is to respond all the the things we match but not overload the user with multiple questions.
 - If there are *emphasised states* return only the last emphasised state
 - If there are no *initiative states*, it is *not coda* and *turns since initiative* are higher or equal to *initiativity*, the next least *iterated state* from *the track* is appended.
