@@ -80,7 +80,7 @@ A CStatus consists of
 - Prompt based intent matching is the __most important__ but also the __least reliable__ part of convform. 
 - Each prompt requires quite a bit of __trial and error__ to work.
 
-__Note: better implementation of [Langchain](https://python.langchain.com/docs/expression_language/primitives/sequence/) to allow for various LLM chains and LLM providers would be a good next step__
+__Note: TODO flexible implementation of [Langchain](https://python.langchain.com/docs/expression_language/primitives/sequence/) to allow for various LLM chains and LLM providers__
 
 ### Prompt resolution
 - Prompt resolution for *says* is relatively simple. 
