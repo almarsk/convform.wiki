@@ -66,7 +66,20 @@ A CStatus consists of
     - mainly used for resolving *prompt says* which require context
 
 ### Intent matching
+- Intent matching here is relatively straight forward. 
+- Each intent has a list of clues which are either a __regex__ or a __prompt__. 
+- If any of the regexes is matched, the intent is matched.
+- The index of the starting character is kept for [__rhematization__](https://github.com/almarsk/convform/wiki/CStatus#Rhematization). 
+- All the prompts are put in one prompt as a [__function call__](https://platform.openai.com/docs/guides/function-calling). 
+- The prompt is asking to return the starting indexes of where the different intent descriptions start in the user input.
+- -1 if they are not there. 
+- The indexes returned usually aren't exact, but the the __order of appearance__ usually corresponds.
+- Using more than __one prompt per intent__ is perhaps __ineffiecient__. 
+- Prompt based intent matching is the __most important__ but also the __least reliable__ part of convform. 
+- Each prompt requires quite a bit of __trial and error__ to work.
 
 ### Rhematization
 
 ### Prompt resolution
+
+
