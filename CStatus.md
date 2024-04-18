@@ -18,7 +18,7 @@ A CStatus consists of
     - serves only for debugging
     - shows all the prompts and their outcomes used in producing current CStatus
 - __matched intents__ more about intent matching in [intent matching](https://github.com/almarsk/convform/wiki/CStatus#Intent-matching)
-- __last states__ *matched states* + *context states* of previous CStatus [rhematized](https://github.com/almarsk/convform/wiki/CStatus#Rhematization
+- __last states__ *matched states* + *context states* of previous CStatus [rhematized](https://github.com/almarsk/convform/wiki/CStatus#Rhematization)
 - __number of turns since initiative__ 
     - plays a role in [rhematization](https://github.com/almarsk/convform/wiki/CStatus#Rhematization
     - if there is a state of *type Initiative* in *last states*, this value will be 0
