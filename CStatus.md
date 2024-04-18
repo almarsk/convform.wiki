@@ -20,11 +20,11 @@ A CStatus consists of
 - __matched intents__ more about intent matching in [intent matching](https://github.com/almarsk/convform/wiki/CStatus#Intent-matching)
 - __last states__ *matched states* + *context states* of previous CStatus [rhematized](https://github.com/almarsk/convform/wiki/CStatus#Rhematization)
 - __number of turns since initiative__ 
-    - plays a role in [rhematization](https://github.com/almarsk/convform/wiki/CStatus#Rhematization
+    - plays a role in [rhematization](https://github.com/almarsk/convform/wiki/CStatus#Rhematization)
     - if there is a state of *type Initiative* in *last states*, this value will be 0
     - otherwise the value is incremented
 - __initiativity__ 
-    - plays a role in [rhematization](https://github.com/almarsk/convform/wiki/CStatus#Rhematization
+    - plays a role in [rhematization](https://github.com/almarsk/convform/wiki/CStatus#Rhematization)
     - if any of the last states have initiativity set, the CStatus value is set to the smallest of them
     - otherwise it stays at its current value
     - default is 1
