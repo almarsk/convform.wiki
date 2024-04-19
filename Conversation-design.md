@@ -2,9 +2,9 @@ The approach to dialogue control taken in Convform is hybrid rule-based. This me
 \
 The design is __not__ done in a __diagram__ interface. Instead we define [__states__](https://github.com/almarsk/convform/wiki/State) and [__intents__](https://github.com/almarsk/convform/wiki/Intent) and the connections between them.\
 \
-When Convform assembles the next reply, it takes into account __all the [states](https://github.com/almarsk/convform/wiki/State)__ that have been matched and went through [rhematization](https://github.com/almarsk/convform/wiki/Rhematization). This means, it is not a traditional state machine in the sense that from each state only one direction can be taken. Implications of this are discussed [here](https://github.com/almarsk/convform/wiki/Rhematization). \
+When Convform assembles the next reply, it takes into account __all the [states](https://github.com/almarsk/convform/wiki/State)__ that have been matched and went through [rhematization](https://github.com/almarsk/convform/wiki/Rhematization). This means, it is not a traditional state machine in the sense that from each state only one direction can be taken. Implications of this are discussed [here](https://github.com/almarsk/convform/wiki/CStatus#Rhematization). \
 \
-The way states can be matched and considered for the next [CStatus](https://github.com/almarsk/convform/wiki/CStatus) is described in details in the [here](https://github.com/almarsk/convform/wiki/CStatus#Rhematization).
+The way states can be matched and considered for the next [CStatus](https://github.com/almarsk/convform/wiki/CStatus) is described in details in the [here](https://github.com/almarsk/convform/wiki/CStatus#Intent-matching).
 
 ### Convcore
 
