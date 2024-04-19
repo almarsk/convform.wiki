@@ -15,8 +15,8 @@ Key classes are [__Flow__](https://github.com/almarsk/convform/wiki/Conversation
 A flow describes one chatbot or one piece of conversation design.\
 \
 A flow consists of 
-- __a list of states__, 
-- __a list of intents__, 
+- __a list of states__ 
+- __a list of intents__,
 - __the track__ a list of backbone states of the conversation
     - pointing at the entry point of the conversation and
     - determining the next state in case 
