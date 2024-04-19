@@ -32,19 +32,19 @@ A flow consists of
 An Intent represents user behavior, dialogue act or literal content of user answer.\
 \
 An intent consists of
-- __a name__ an identificator
+- __a name__
 - __a match against__ a list of clues to determine, whether the intent is matched, if it is found in *possible intents*
     - strings to *string-match* using regex
     - prompt that describe the *user behavior*
 - __adjacent__ states that are considered in [rhematization](https://github.com/almarsk/convform/wiki/Rhematization) if intent is matched
 - __context intents__ intents that are always considered *possible intents* until matched or end of conversation if intent is matched. Can be useful if we expect some user behavior based on previous *user behavior*.
-- __iterate staes__ states whos usage in usage history is incremented if intent is matched. Useful if a *say* in a state becomes obsolete based on some *user behavior*.
+- __iterate states__ states whos usage in usage history is incremented if intent is matched. Useful if a *say* in a state becomes obsolete based on some *user behavior*.
 
 ### State
 A state represents one component of a bot utterance and all the relevant information.\
 \
 A state consists of
-- __a name__ an identificator
+- __a name__
 - __intents__ a map of intents 
     - If previous CStatus has a state in its *last states*, its intents will be considered *possible intents*. 
     - Intent names are keys here
