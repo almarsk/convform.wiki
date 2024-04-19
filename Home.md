@@ -1,5 +1,3 @@
-**Note: this wiki is currently in the works, there will be missing information. Feel free to reach out**
-
 ### Introduction 
 Welcome to the Convform wiki!\
 \
