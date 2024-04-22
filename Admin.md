@@ -33,6 +33,19 @@ from left:
 - __floppy disk__ archives flow
 
 ### Editor
+The flow editor consists of three sections.
+The status on the left
+- if the flow is valid, there is a run button there
+- otherwise all issues are described
+
+The rest of the interface is taken up by two editor panels, which share the capabilities
+- they can display and edit flow meta information on the *globe* button
+- they can list all intents or all states on *cloud* and *target* buttons
+    - each item can be deleted, renamed or copied
+    - clicking the item opens its configuration
+    - more about config in the [State](https://github.com/almarsk/convform/wiki/Conversation-design#State) and [Intent](https://github.com/almarsk/convform/wiki/Conversation-design#Intent) sections.
+    - All changes must be confirmed by save button.
+    - Unsaved changes will be reset if the other panel make a save.
 
 
 ### Reader
