@@ -32,16 +32,18 @@ from left:
 - __download__ exports flow in json, see more at [Flow](https://github.com/almarsk/convform/wiki/Admin#Flow)
 - __floppy disk__ archives flow
 
-### Reader
-
-
 ### Editor
 
+### Reader
+The reader interface allows to read through the conversations.\
+There is a __home button__, an __export all conversations button__ and __all conversations listed__ with basic meta data\
+\
+When clicked, a conversation record displays a navbar, meta data of the conversation and its transcript.\
+Each bot turn has two buttons
+- __microscope__ shows the [CStatus](https://github.com/almarsk/convform/wiki/CStatus) of given turn.
+- __rocket__ goes into tester, where given [CStatus](https://github.com/almarsk/convform/wiki/CStatus) can be debugged.
 
 ### Tester
 
 
-### Make a chatbot
 
-
-### Run a chatbot
