@@ -34,6 +34,7 @@ from left:
 
 ### Editor
 
+
 ### Reader
 The reader interface allows to read through the conversations.\
 There is a __home button__, an __export all conversations button__ and __all conversations listed__ with basic meta data\
@@ -41,9 +42,18 @@ There is a __home button__, an __export all conversations button__ and __all con
 When clicked, a conversation record displays a navbar, meta data of the conversation and its transcript.\
 Each bot turn has two buttons
 - __microscope__ shows the [CStatus](https://github.com/almarsk/convform/wiki/CStatus) of given turn.
-- __rocket__ goes into tester, where given [CStatus](https://github.com/almarsk/convform/wiki/CStatus) can be debugged.
+- __rocket__ 
+    - only displays if flow is valid
+    - goes into [Tester](https://github.com/almarsk/convform/wiki/Admin#Tester)
+    - here [CStatus](https://github.com/almarsk/convform/wiki/CStatus) can be debugged.
 
 ### Tester
-
-
+- in the center
+    - form with relevant fields of [CStatus](https://github.com/almarsk/convform/wiki/CStatus)
+    - button to run it
+- on the left 
+    - all the states and intents that are available in the flow
+    - if there are any invalid states or intents in the CStatus form, they will be mentioned here.
+- on the right
+    - the next CStatus will be displayed once the run button is clicked
 
