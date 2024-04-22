@@ -30,5 +30,19 @@ from left:
     - displays *crane* if flow is valid
     - displays *tool* if its invalid
 - __twins__ duplicates flow
-- __download__ downloads flow in json, see more at [Flow](https://github.com/almarsk/convform/wiki/Admin#Flow)
+- __download__ exports flow in json, see more at [Flow](https://github.com/almarsk/convform/wiki/Admin#Flow)
 - __floppy disk__ archives flow
+
+### Reader
+
+
+### Editor
+
+
+### Tester
+
+
+### Make a chatbot
+
+
+### Run a chatbot
