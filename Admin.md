@@ -6,9 +6,8 @@ In the admin, there are __folders__ and __flows__.
 ### Folders 
 - can be created on the last line
 - can be archived by the floppy disk button
-- currently can't be renamed
-
-#### Top archive button
+- currently can't be 
+__Top archive button__
 The top folder button helps 
 - view all archived folders
 - view the *archived* flows folder
