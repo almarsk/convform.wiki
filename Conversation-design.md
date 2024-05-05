@@ -51,8 +51,12 @@ A state consists of
     - values are states, that are added to adjacent of respective intents and considered in [rhematization](https://github.com/almarsk/convform/wiki/Rhematization) if their parent intent is matched.
 - __say__ a list of possible chatbot *say* components.
     - prompt
-        - with a couple of previous turns by default
+        - with a couple of previous turns for context by default
         - without context if state is emphasized and comes out as last of emphasized states in rhematization
+        - different chaining the prompts can be used, the default chain is called basic
+            - to create new chain, 
+                - its script should be added in convcore/prompting/chains/state 
+                - and its name added in the registered_chains.py file
     - string that is just returned
 - __response_type__ 
     - Responsive, Inititative, Connective or Flexible
