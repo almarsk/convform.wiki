@@ -36,6 +36,10 @@ An intent consists of
 - __a match against__ a list of clues to determine, whether the intent is matched, if it is found in *possible intents*
     - strings to *string-match* using regex
     - prompt that describe the *user behavior*
+        - different chaining the prompts can be used, the default chain is called basic
+            - to create new chain, 
+                - its script should be added in convcore/prompting/chains/state 
+                - and its name added in the registered_chains.py file
 - __adjacent__ states that are considered in [rhematization](https://github.com/almarsk/convform/wiki/Rhematization) if intent is matched
 - __context intents__ intents that are always considered *possible intents* until matched or end of conversation if intent is matched. Can be useful if we expect some user behavior based on previous *user behavior*.
 - __iterate states__ states whos usage in usage history is incremented if intent is matched. Useful if a *say* in a state becomes obsolete based on some *user behavior*.
