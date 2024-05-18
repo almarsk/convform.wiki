@@ -1,4 +1,5 @@
 todo: add intent iteration
+todo: add prompting chains
 
 ### CStatus
 Conversation status (CStatus for short) represents the current belief state of the chatbot.\
