@@ -1,3 +1,5 @@
+todo: add intent iteration
+
 The approach to dialogue control taken in Convform is hybrid rule-based. This means one has the option to make a fully __rule-based__ chatbot with __hardcoded answers__ and __string-matching based intent recognition__, fully rely on the openai API to __resolve prompts__ or look for something in the middle.\
 \
 The design is __not__ done in a __diagram__ interface. Instead we define [__states__](https://github.com/almarsk/convform/wiki/State) and [__intents__](https://github.com/almarsk/convform/wiki/Intent) and the connections between them.\
